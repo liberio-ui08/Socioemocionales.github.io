@@ -1,0 +1,23 @@
+.tabla-info {
+width: 100%;
+border-collapse: collapse;
+margin: 15px 0;
+background: #ffe6f2;
+border-radius: 10px;
+overflow: hidden;
+}
+
+
+.tabla-info th {
+background: #ff007f;
+color: white;
+padding: 12px;
+font-size: 18px;
+}
+
+
+.tabla-info td {
+padding: 10px;
+border-bottom: 1px solid #ff66a3;
+font-size: 17px;
+}
